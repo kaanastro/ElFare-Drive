@@ -142,3 +142,7 @@ El takibi için Google'ın [MediaPipe Hand Landmarker](https://ai.google.dev/edg
 ## Üçüncü taraf bileşenler
 
 `model/` klasöründeki `hand_landmarker.task` ve `pose_landmarker_lite.task` dosyaları Google MediaPipe modelleridir ve kendi lisanslarına (Apache 2.0) tabidir. ElFare; Google, Microsoft, Xbox, NVIDIA veya Forza ile bağlantılı değildir. Adları yalnızca uyumluluğu anlatmak için geçer.
+
+## Lisans
+
+ElFare [MIT lisansı](LICENSE) ile yayımlanır. `model/` klasöründeki modeller kendi lisanslarına tabidir.
