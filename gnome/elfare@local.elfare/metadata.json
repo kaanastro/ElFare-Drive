@@ -1,0 +1,7 @@
+{
+  "uuid": "elfare@local.elfare",
+  "name": "ElFare",
+  "description": "Üst çubuktan ElFare'yi açar veya penceresini öne getirir.",
+  "shell-version": ["48"],
+  "version": 1
+}

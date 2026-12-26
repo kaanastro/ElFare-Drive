@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=ElFare
+Comment=Kamera ile yerel el takibi
+Exec="@ELFARE_DIR@/Baslat.sh" --login
+Icon=@ELFARE_DIR@/elfare.svg
+Terminal=false
+StartupNotify=false
+Categories=Utility;Accessibility;

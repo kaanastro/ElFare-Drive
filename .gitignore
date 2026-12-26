@@ -1,0 +1,36 @@
+# Environment and build tools
+.venv/
+__pycache__/
+*.pyc
+android/.araclar/
+android/build/
+android/derleme/
+
+# Signing key: never publish
+*.keystore
+*.jks
+*.idsig
+*.key
+
+# Local recordings, voice-over and videos (large, personal)
+kayitlar/
+*.mp4
+*.mkv
+
+# Separate project and tool state
+Erol_Reels/
+.claude/
+.superpowers/
+
+# Machine-local config
+/.bash_profile
+/.bashrc
+/.gitconfig
+/.gitmodules
+/.idea
+/.mcp.json
+/.profile
+/.ripgreprc
+/.vscode
+/.zprofile
+/.zshrc
